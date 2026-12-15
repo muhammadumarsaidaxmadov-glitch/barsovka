@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MuhammadUmar Barsovka — Zamonaviy erkaklar va ayollar barsovkalari, oversize hoodie, zamokli barsovka va sifatli svitshotlar do'koni.">
+    <meta name="keywords" content="barsovka, hoodie, sweatshirt, zamokli barsovka, oversize barsovka, muhammadumar barsovka, toshkent kiyim dokoni">
+    <meta name="author" content="MuhammadUmar Barsovka">
+    <title>MuhammadUmar Barsovka — Zamonaviy Oq va Qora Barsovkalar Do'koni</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Asosiy CSS fayl -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+    <!-- ==================== 1. TOP ANNOUNCEMENT BAR ==================== -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <span><i class="fa-solid fa-truck-fast"></i> Toshkent bo'ylab 24 soat ichida bepul yetkazib berish!</span>
+                <span class="divider">|</span>
+                <span><i class="fa-solid fa-rotate"></i> O'lcham to'g'ri kelmasa 7 kun ichida almashtirish</span>
+            </div>
+            <div class="top-bar-right">
+                <a href="tel:+998901234567" class="top-link">
+                    <i class="fa-solid fa-phone-volume"></i> +998 (90) 123-45-67
+                </a>
+                <span class="divider">|</span>
+                <span class="work-hours"><i class="fa-regular fa-clock"></i> Har kuni: 09:00 – 22:00</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 2. HEADER & NAVIGATION ==================== -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <!-- Logo -->
+            <a href="index.html" class="logo" aria-label="MuhammadUmar Barsovka bosh sahifa">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-shirt"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">MuhammadUmar</span>
+                    <span class="logo-subtitle">BARSOVKA STUDIO</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-menu" id="navMenu" aria-label="Asosiy menyu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Bosh sahifa</a></li>
+                    <li><a href="products.html" class="nav-link">Katalog <span class="badge-new">2026</span></a></li>
+                    <li><a href="#categories" class="nav-link">Fasonlar</a></li>
+                    <li><a href="#flash-sale" class="nav-link">Aksiyalar</a></li>
+                    <li><a href="#features" class="nav-link">Afzalliklar</a></li>
+                    <li><a href="#faq" class="nav-link">Savol-javob</a></li>
+                    <li><a href="#footer" class="nav-link">Aloqa</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="header-actions">
+                <!-- Quick Search Form -->
+                <form class="header-search" id="headerSearchForm" action="products.html" method="GET">
+                    <input
+                        type="text"
+                        name="q"
+                        id="headerSearchInput"
+                        placeholder="Barsovka yoki fason qidirish..."
+                        autocomplete="off"
+                    >
+                    <button type="submit" aria-label="Qidirish">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+
+                <!-- Wishlist Button -->
+                <button class="action-btn" id="openWishlistBtn" aria-label="Sevimlilar" title="Sevimlilar ro'yxati">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="action-badge" id="wishlistCount">0</span>
+                </button>
+
+                <!-- Cart Button -->
+                <button class="action-btn cart-trigger" id="openCartBtn" aria-label="Savatni ochish" title="Xarid savati">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="action-badge" id="cartCount">0</span>
+                </button>
+
+                <!-- Mobile Hamburger Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyuni ochish">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 3. HERO SECTION ==================== -->
+    <main>
+        <section class="hero-section">
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+            <div class="container hero-grid">
+                <!-- Left Content -->
+                <div class="hero-content">
+                    <div class="hero-pill">
+                        <span class="pulse-dot"></span>
+                        <span>2026-yilgi Minimalist Oq va Qora Kolleksiya</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Kundalik Uslubingiz Uchun <span class="underline-accent">Premium Barsovkalar</span>
+                    </h1>
+                    <p class="hero-description">
+                        <strong>MuhammadUmar Barsovka</strong> do'konida 100% tabiiy paxta va uch ipli (3-nitka) zich matodan tikilgan zamokli, oversize va klassik barsovkalarni kashf eting.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="products.html" class="btn btn-primary btn-lg">
+                            <span>Katalogni ko'rish</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#flash-sale" class="btn btn-outline-dark btn-lg">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span>Haftalik Chegirma</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Metrics -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <strong class="stat-number">120+</strong>
+                            <span class="stat-label">Barsovka modellari</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <strong class="stat-number">6,800+</strong>
+                            <span class="stat-label">Doimiy mijozlar</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <strong class="stat-number">380 GSM</strong>
+                            <span class="stat-label">Zich paxta mato</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Showcase Image -->
+                <div class="hero-visual">
+                    <div class="hero-image-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=950&q=85"
+                            alt="Qora kapyushonli premium barsovka"
+                            class="hero-main-img"
+                        >
+                        <!-- Floating Top Card -->
+                        <div class="floating-card floating-top">
+                            <div class="floating-icon">
+                                <i class="fa-solid fa-layer-group"></i>
+                            </div>
+                            <div>
+                                <span class="floating-title">3-Nitka Zich Mato</span>
+                                <span class="floating-sub">Shaklini yo'qotmaydi, tivitlanmaydi</span>
+                            </div>
+                        </div>
+
+                        <!-- Floating Bottom Card -->
+                        <div class="floating-card floating-bottom">
+                            <div class="floating-badge">S–3XL</div>
+                            <div>
+                                <span class="floating-title">Barcha O'lchamlar</span>
+                                <span class="floating-sub">Kiyib ko'rib sotib olish imkoniyati</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 4. COLLECTIONS STRIP ==================== -->
+        <section class="brands-section" aria-label="Asosiy barsovka fasonlari">
+            <div class="container">
+                <p class="brands-caption">Mashhur kolleksiyalar va yo'nalishlar</p>
+                <div class="brands-grid">
+                    <a href="products.html?style=Oversize" class="brand-card">OVERSIZE FIT</a>
+                    <a href="products.html?style=Zamokli" class="brand-card">ZIP HOODIE</a>
+                    <a href="products.html?style=Klassik" class="brand-card">CLASSIC BLACK</a>
+                    <a href="products.html?style=Oq" class="brand-card">PURE WHITE</a>
+                    <a href="products.html?style=Svitshot" class="brand-card">CREWNECK</a>
+                    <a href="products.html?style=Qishki" class="brand-card">HEAVY FLEECE</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 5. CATEGORIES SECTION ==================== -->
+        <section class="categories-section section-padding" id="categories">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-tag">Kategoriyalar</span>
+                        <h2 class="section-title">Fason va Mavsum Bo'yicha Tanlang</h2>
+                    </div>
+                    <a href="products.html" class="view-all-link">
+                        Barchasini ko'rish <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="categories-grid">
+                    <!-- Category 1 -->
+                    <a href="products.html?style=Oversize" class="category-card">
+                        <div class="category-img-wrap">
+                            <img
+                                src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=80"
+                                alt="Oversize qora barsovka"
+                                loading="lazy"
+                            >
+                            <span class="category-badge">Top fason</span>
+                        </div>
+                        <div class="category-info">
+                            <h3>Oversize Barsovkalar</h3>
+                            <p>Keng va erkin bichimli, street-style uslubidagi kapyushonli modellar</p>
+                            <span class="category-cta">Ko'rish <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- Category 2 -->
+                    <a href="products.html?style=Zamokli" class="category-card">
+                        <div class="category-img-wrap">
+                            <img
+                                src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=700&q=80"
+                                alt="Oq zamokli va klassik barsovkalar"
+                                loading="lazy"
+                            >
+                            <span class="category-badge">Amaliy</span>
+                        </div>
+                        <div class="category-info">
+                            <h3>Zamokli (Zip) Barsovkalar</h3>
+                            <p>Metall YKK zamokli, kiyishga qulay kundalik va sport modellari</p>
+                            <span class="category-cta">Ko'rish <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- Category 3 -->
+                    <a href="products.html?style=Oq" class="category-card">
+                        <div class="category-img-wrap">
+                            <img
+                                src="https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=700&q=80"
+                                alt="Oq minimalist barsovka"
+                                loading="lazy"
+                            >
+                            <span class="category-badge">Oq kolleksiya</span>
+                        </div>
+                        <div class="category-info">
+                            <h3>Oq Minimalist Modellar</h3>
+                            <p>Sof oq rangdagi toza dizaynli, har qanday shim bilan mos tushuvchi barsovkalar</p>
+                            <span class="category-cta">Ko'rish <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- Category 4 -->
+                    <a href="products.html?style=Qishki" class="category-card">
+                        <div class="category-img-wrap">
+                            <img
+                                src="https://images.unsplash.com/photo-1509942774463-acf339cf87d5?auto=format&fit=crop&w=700&q=80"
+                                alt="Issiq qishki flisli barsovka"
+                                loading="lazy"
+                            >
+                            <span class="category-badge">Issiq flis</span>
+                        </div>
+                        <div class="category-info">
+                            <h3>Qishki Flisli Barsovkalar</h3>
+                            <p>Ichki qismi yumshoq nachosli, sovuq kunlar uchun issiq va qalin modellar</p>
+                            <span class="category-cta">Ko'rish <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 6. FEATURED PRODUCTS (DYNAMIC FROM JS) ==================== -->
+        <section class="featured-section section-padding bg-gray-light">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-tag">Eng ko'p sotilganlar</span>
+                        <h2 class="section-title">Mashhur Barsovka Modellari</h2>
+                    </div>
+
+                    <!-- Filter Tabs -->
+                    <div class="tab-buttons" id="homeProductTabs">
+                        <button class="tab-btn active" data-filter="all">Barchasi</button>
+                        <button class="tab-btn" data-filter="Oversize">Oversize</button>
+                        <button class="tab-btn" data-filter="Zamokli">Zamokli</button>
+                        <button class="tab-btn" data-filter="Oq">Oq rang</button>
+                        <button class="tab-btn" data-filter="Qishki">Qishki flis</button>
+                    </div>
+                </div>
+
+                <!-- Products Grid populated by main.js -->
+                <div class="products-grid" id="featuredProductsGrid">
+                    <!-- JS orqali kartalar yuklanadi -->
+                </div>
+
+                <div class="section-footer-center">
+                    <a href="products.html" class="btn btn-primary btn-lg">
+                        <span>Barcha barsovkalarni ko'rish</span>
+                        <i class="fa-solid fa-grid-2"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 7. FLASH SALE / PROMO BANNER ==================== -->
+        <section class="promo-section section-padding" id="flash-sale">
+            <div class="container">
+                <div class="promo-box">
+                    <div class="promo-content">
+                        <span class="promo-badge">
+                            <i class="fa-solid fa-fire"></i> HAFTALIK MAXSUS TAKLIF
+                        </span>
+                        <h2 class="promo-title">
+                            Monochrome Black & White Set (2 dona) — <span class="highlight-white">25% Chegirma</span>
+                        </h2>
+                        <p class="promo-text">
+                            1 ta qora Oversize barsovka va 1 ta oq Klassik barsovka to'plamini maxsus narxda xarid qiling. Zich 380 GSM paxta mato va bepul yetkazib berish!
+                        </p>
+
+                        <!-- Countdown Timer -->
+                        <div class="countdown-wrap" id="promoCountdown">
+                            <div class="time-box">
+                                <span class="time-val" id="days">02</span>
+                                <span class="time-lbl">Kun</span>
+                            </div>
+                            <div class="time-box">
+                                <span class="time-val" id="hours">15</span>
+                                <span class="time-lbl">Soat</span>
+                            </div>
+                            <div class="time-box">
+                                <span class="time-val" id="minutes">38</span>
+                                <span class="time-lbl">Daqiqa</span>
+                            </div>
+                            <div class="time-box">
+                                <span class="time-val" id="seconds">44</span>
+                                <span class="time-lbl">Soniya</span>
+                            </div>
+                        </div>
+
+                        <div class="promo-price-row">
+                            <div class="promo-prices">
+                                <span class="old-price">640 000 so'm</span>
+                                <span class="new-price">480 000 so'm</span>
+                            </div>
+                            <button class="btn btn-white btn-lg" onclick="addPromoToCart()">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>To'plamni savatga qo'shish</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="promo-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=850&q=85"
+                            alt="Monochrome Black and White Barsovka Set"
+                            loading="lazy"
+                        >
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 8. WHY CHOOSE US (FEATURES) ==================== -->
+        <section class="features-section section-padding" id="features">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tag">Sifat kafolati</span>
+                    <h2 class="section-title">Nega Aynan MuhammadUmar Barsovka?</h2>
+                    <p class="section-subtitle">
+                        Biz har bir tikuv choki, mato zichligi va zamok sifatini alohida nazoratdan o'tkazamiz.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-medal"></i>
+                        </div>
+                        <h3>100% Premium Paxta</h3>
+                        <p>Nafas oluvchi, yuvilganda kirishmaydigan va rangini yo'qotmaydigan yuqori sifatli trikotaj matolar.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-truck-fast"></i>
+                        </div>
+                        <h3>Tezkor Yetkazish</h3>
+                        <p>Toshkent bo'ylab buyurtmalar 24 soat ichida bepul yetkaziladi, viloyatlarga pochta orqali yuboriladi.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-ruler-combined"></i>
+                        </div>
+                        <h3>Aniq O'lcham Jadvali</h3>
+                        <p>S dan 3XL gacha barcha o'lchamlar mavjud. Kuryer orqali ikki xil o'lchamni kiyib ko'rish mumkin.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-rotate-left"></i>
+                        </div>
+                        <h3>Oson Almashtirish</h3>
+                        <p>O'lcham yoki fason ma'qul kelmasa, 7 kun ichida muammosiz boshqa modelga almashtirib beramiz.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 9. CUSTOMER REVIEWS ==================== -->
+        <section class="reviews-section section-padding bg-gray-light">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tag">Mijozlar fikri</span>
+                    <h2 class="section-title">Xaridorlarimiz Biz Haqimizda</h2>
+                </div>
+
+                <div class="reviews-grid">
+                    <article class="review-card">
+                        <div class="review-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">
+                            "MuhammadUmar Barsovka do'konidan qora Oversize hoodie oldim. Matosi juda qalin va yumshoq ekan, bir necha marta yuvdim — umuman tivitlanmadi."
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">JA</div>
+                            <div>
+                                <h4>Javohir Abdullayev</h4>
+                                <span>Toshkent sh., Yunusobod</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">
+                            "Oq zamokli barsovka buyurtma qildim. Kuryer L va XL o'lchamlarini olib keldi, kiyib ko'rib o'zimga mosini oldim. Xizmat darajasi zo'r."
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">MS</div>
+                            <div>
+                                <h4>Madina Sobirova</h4>
+                                <span>Toshkent sh., Mirzo Ulug'bek</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">
+                            "Narxi va sifati juda mos. Ayniqsa oq-qora kolleksiyadagi minimalist dizaynlar menga juda yoqdi, yana buyurtma beraman."
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">OR</div>
+                            <div>
+                                <h4>Otabek Rahimov</h4>
+                                <span>Farg'ona shahri</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 10. FAQ ACCORDION SECTION ==================== -->
+        <section class="faq-section section-padding" id="faq">
+            <div class="container faq-container">
+                <div class="section-header center">
+                    <span class="section-tag">Ko'p so'raladigan savollar</span>
+                    <h2 class="section-title">Sizni Qiziqtirgan Savollarga Javoblar</h2>
+                </div>
+
+                <div class="faq-list" id="faqList">
+                    <div class="faq-item active">
+                        <button class="faq-question">
+                            <span>Barsovkalar qanday matodan tikilgan va yuvilganda kirishmaydimi?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Barcha barsovkalarimiz 320–380 GSM zichlikdagi 3-nitka (diagonal va flis) tabiiy paxta matodan tikilgan. Oldindan maxsus ishlov berilgani sababli 30°C haroratda yuvilganda shaklini saqlaydi.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>O'lchamni qanday to'g'ri tanlash mumkin?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Buyurtma berganingizda operatorimiz bo'yingiz va vazningizga qarab aniq o'lchamni tavsiya qiladi. Toshkent shahrida kuryer 2 ta yaqin o'lchamni olib boradi.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Viloyatlarga yetkazib berish qancha vaqt oladi?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>O'zbekistonning barcha viloyat markazlariga BTS yoki Fargo pochta xizmati orqali 1–2 ish kuni ichida yetkazib beramiz.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>To'lovni qaysi usullarda amalga oshirish mumkin?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Buyurtmani qo'lingizga olganingizdan so'ng naqd pul, Payme, Click yoki Uzcard/Humo kartalari orqali to'lashingiz mumkin.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 11. NEWSLETTER / CALL BACK ==================== -->
+        <section class="cta-banner-section">
+            <div class="container">
+                <div class="cta-banner">
+                    <div class="cta-text">
+                        <h2>O'lcham yoki fason tanlashda ikkilanyapsizmi?</h2>
+                        <p>Telefon raqamingizni qoldiring, stilist-operatorimiz qo'ng'iroq qilib sizga mos barsovkani tanlab beradi.</p>
+                    </div>
+                    <form class="cta-form" id="callbackForm">
+                        <input type="tel" id="callbackPhone" placeholder="+998 (__) ___-__-__" required>
+                        <button type="submit" class="btn btn-white">
+                            <span>Qo'ng'iroq kutaman</span>
+                            <i class="fa-solid fa-headset"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== 12. FOOTER ==================== -->
+    <footer class="footer" id="footer">
+        <div class="container footer-grid">
+            <!-- Brand Info -->
+            <div class="footer-col">
+                <a href="index.html" class="logo footer-logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-shirt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title">MuhammadUmar</span>
+                        <span class="logo-subtitle">BARSOVKA STUDIO</span>
+                    </div>
+                </a>
+                <p class="footer-desc">
+                    MuhammadUmar Barsovka — minimalist oq va qora uslubdagi premium barsovkalar, oversize hoodie va svitshotlar brendi.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4 class="footer-heading">Sahifalar</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li><a href="products.html">Barcha barsovkalar</a></li>
+                    <li><a href="#categories">Fasonlar kategoriyasi</a></li>
+                    <li><a href="#flash-sale">Haftalik aksiya</a></li>
+                    <li><a href="#faq">Ko'p beriladigan savollar</a></li>
+                </ul>
+            </div>
+
+            <!-- Collections -->
+            <div class="footer-col">
+                <h4 class="footer-heading">Kolleksiyalar</h4>
+                <ul class="footer-links">
+                    <li><a href="products.html?style=Oversize">Oversize Barsovkalar</a></li>
+                    <li><a href="products.html?style=Zamokli">Zamokli Barsovkalar</a></li>
+                    <li><a href="products.html?style=Oq">Oq Kolleksiya</a></li>
+                    <li><a href="products.html?style=Klassik">Qora Klassik Modellar</a></li>
+                    <li><a href="products.html?style=Qishki">Qishki Flisli Barsovkalar</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-col">
+                <h4 class="footer-heading">Aloqa Ma'lumotlari</h4>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Toshkent sh., Olmazor tumani, Qoraqamish 2/4, 18-do'kon</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <a href="tel:+998901234567">+998 (90) 123-45-67</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="mailto:info@muhammadumarbarsovka.uz">info@muhammadumarbarsovka.uz</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-clock"></i>
+                        <span>Dushanba – Yakshanba: 09:00 – 22:00</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 MuhammadUmar Barsovka. Barcha huquqlar himoyalangan.</p>
+                <div class="payment-methods">
+                    <span class="pay-badge">UZCARD</span>
+                    <span class="pay-badge">HUMO</span>
+                    <span class="pay-badge">PAYME</span>
+                    <span class="pay-badge">CLICK</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== 13. SLIDE-OVER SHOPPING CART DRAWER ==================== -->
+    <div class="drawer-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Xarid savati">
+        <div class="drawer-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Xarid savati</h3>
+            <button class="close-drawer-btn" id="closeCartBtn" aria-label="Yopish">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="drawer-body" id="cartItemsContainer">
+            <!-- JS orqali savat mahsulotlari yuklanadi -->
+        </div>
+
+        <div class="drawer-footer" id="cartDrawerFooter">
+            <div class="cart-summary-row">
+                <span>Yetkazib berish:</span>
+                <span class="free-delivery">Bepul</span>
+            </div>
+            <div class="cart-summary-row total">
+                <span>Jami summa:</span>
+                <strong id="cartTotalPrice">0 so'm</strong>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn">
+                <span>Buyurtmani rasmiylashtirish</span>
+                <i class="fa-solid fa-check"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- ==================== 14. QUICK VIEW & CHECKOUT MODALS ==================== -->
+    <div class="modal-overlay" id="productModalOverlay">
+        <div class="modal-box" id="productModalContent"></div>
+    </div>
+
+    <div class="modal-overlay" id="checkoutModalOverlay">
+        <div class="modal-box checkout-modal">
+            <button class="modal-close" id="closeCheckoutModal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="checkout-header">
+                <span class="section-tag">Tezkor buyurtma</span>
+                <h2>Buyurtmani Rasmiylashtirish</h2>
+                <p>Ma'lumotlaringizni kiriting, operatorimiz tezda bog'lanadi.</p>
+            </div>
+            <form id="orderSubmitForm" class="checkout-form">
+                <div class="form-group">
+                    <label for="customerName">Ism va familiyangiz *</label>
+                    <input type="text" id="customerName" placeholder="Masalan: MuhammadUmar Karimov" required>
+                </div>
+                <div class="form-group">
+                    <label for="customerPhone">Telefon raqamingiz *</label>
+                    <input type="tel" id="customerPhone" placeholder="+998 (90) 123-45-67" required>
+                </div>
+                <div class="form-group">
+                    <label for="customerAddress">Yetkazib berish manzili *</label>
+                    <input type="text" id="customerAddress" placeholder="Shahar, tuman, ko'cha va uy raqami" required>
+                </div>
+                <div class="form-group">
+                    <label for="paymentType">To'lov turi</label>
+                    <select id="paymentType">
+                        <option value="naqd">Naqd pul (kiyib ko'rib to'lash)</option>
+                        <option value="karta">Plastik karta (Payme / Click / Terminal)</option>
+                        <option value="rassrochka">Bo'lib to'lash</option>
+                    </select>
+                </div>
+                <div class="checkout-total-bar">
+                    <span>To'lanadigan summa:</span>
+                    <strong id="checkoutModalTotal">0 so'm</strong>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block btn-lg">
+                    <i class="fa-solid fa-paper-plane"></i> Buyurtmani tasdiqlash
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Asosiy JavaScript fayl -->
+    <script src="main.js"></script>
+</body>
+</html>
